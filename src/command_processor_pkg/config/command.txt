@@ -1,0 +1,17 @@
+serio
+muy feliz
+feliz
+muy triste 
+triste
+disgustado
+enfadado
+asustado
+sorprendido
+adelante
+atras
+derecha
+izquierda
+girar a la derecha
+girar a la izquierda
+parar
+apagar

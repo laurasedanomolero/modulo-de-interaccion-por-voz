@@ -1,0 +1,7 @@
+SpeechRecognition==3.14.1
+openai-whisper==1.0.0
+openai==0.28.0
+rapidfuzz==3.12.2
+edge-tts==7.0.1
+pygame==2.6.1
+pyusb==1.2.1
